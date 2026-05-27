@@ -1,0 +1,238 @@
+export const offerSeeds = [
+    {
+        slug: "first-drive-promo",
+        sortOrder: 1,
+        isPublished: true,
+        title: {
+            ru: "Первый заказ с выгодой",
+            en: "First booking incentive",
+        },
+        excerpt: {
+            ru: "Промокод для первого бронирования: скидка работает на любой автомобиль из каталога.",
+            en: "A promo code for the first booking: the discount works with any vehicle in the catalog.",
+        },
+        description: [
+            {
+                ru: "Код создан для клиентов, которые ещё не оформляли заказ в Luxerra. Он помогает сделать первый шаг без долгого согласования условий.",
+                en: "This code is built for clients who have not booked with Luxerra yet. It helps make the first step easier.",
+            },
+            {
+                ru: "Введите промокод на странице бронирования, и система сразу покажет ориентировочную экономию.",
+                en: "Enter the promo code on the booking page and the system will show the estimated savings immediately.",
+            },
+        ],
+        image: "/hero.png",
+        imageAlt: {
+            ru: "Первое бронирование Luxerra",
+            en: "Luxerra first booking",
+        },
+        badge: {
+            ru: "Первый заказ",
+            en: "First booking",
+        },
+        promoCode: "FIRST15",
+        discountType: "percent",
+        discountValue: 15,
+        applyScope: "all",
+        audience: "first_booking",
+        vehicleSlugs: [],
+        serviceSlugs: [],
+        assignedUserIds: [],
+        assignedEmails: [],
+        minRentalDays: 1,
+        minSubtotalUsd: 0,
+        maxTotalUses: null,
+        maxUsesPerUser: 1,
+        usageCount: 0,
+        redemptions: [],
+        terms: [
+            {
+                ru: "Доступен клиентам без завершённых заказов.",
+                en: "Available to clients without completed bookings.",
+            },
+            {
+                ru: "Используется один раз на пользователя.",
+                en: "Can be used once per user.",
+            },
+        ],
+        startsAt: new Date("2026-01-01T00:00:00.000Z"),
+        endsAt: null,
+    },
+    {
+        slug: "bmw-i7-private-code",
+        sortOrder: 2,
+        isPublished: true,
+        title: {
+            ru: "BMW i7 по персональному коду",
+            en: "BMW i7 private code",
+        },
+        excerpt: {
+            ru: "Скидка на конкретный представительский автомобиль для поездок с максимальным комфортом.",
+            en: "A discount for a specific executive vehicle built around maximum comfort.",
+        },
+        description: [
+            {
+                ru: "Промокод привязан к BMW i7 eDrive50 и не применяется к другим автомобилям.",
+                en: "The promo code is bound to BMW i7 eDrive50 and does not apply to other vehicles.",
+            },
+            {
+                ru: "Администратор может сделать такой код персональным, добавив email клиента в dashboard.",
+                en: "An administrator can make this code personal by adding a client email in the dashboard.",
+            },
+        ],
+        image: "/booking-bmw/bmw-i7-edrive50-front.png",
+        imageAlt: {
+            ru: "BMW i7 eDrive50 Luxerra",
+            en: "Luxerra BMW i7 eDrive50",
+        },
+        badge: {
+            ru: "BMW i7",
+            en: "BMW i7",
+        },
+        promoCode: "I7VIP10",
+        discountType: "percent",
+        discountValue: 10,
+        applyScope: "vehicle",
+        audience: "public",
+        vehicleSlugs: ["bmw-i7-edrive50"],
+        serviceSlugs: [],
+        assignedUserIds: [],
+        assignedEmails: [],
+        minRentalDays: 1,
+        minSubtotalUsd: 0,
+        maxTotalUses: 50,
+        maxUsesPerUser: 1,
+        usageCount: 0,
+        redemptions: [],
+        terms: [
+            {
+                ru: "Работает только с BMW i7 eDrive50.",
+                en: "Works only with BMW i7 eDrive50.",
+            },
+            {
+                ru: "Количество использований ограничено.",
+                en: "Usage count is limited.",
+            },
+        ],
+        startsAt: new Date("2026-01-01T00:00:00.000Z"),
+        endsAt: new Date("2026-12-31T23:59:59.000Z"),
+    },
+    {
+        slug: "long-rental-returning",
+        sortOrder: 3,
+        isPublished: true,
+        title: {
+            ru: "Длительная аренда для постоянных клиентов",
+            en: "Long rental for returning clients",
+        },
+        excerpt: {
+            ru: "Промокод для пользователей с историей заказов: выгоднее при аренде от 7 дней.",
+            en: "A code for users with booking history: better value for rentals from 7 days.",
+        },
+        description: [
+            {
+                ru: "Код рассчитан на повторные командировки, отпуск или временную замену личного автомобиля.",
+                en: "The code is designed for repeat business trips, vacations, or temporary replacement vehicles.",
+            },
+            {
+                ru: "Условие по сроку проверяется автоматически перед отправкой заявки.",
+                en: "The rental duration condition is checked automatically before request submission.",
+            },
+        ],
+        image: "/ctaSection.png",
+        imageAlt: {
+            ru: "Длительная аренда Luxerra",
+            en: "Luxerra long rental",
+        },
+        badge: {
+            ru: "От 7 дней",
+            en: "7+ days",
+        },
+        promoCode: "LONG20",
+        discountType: "percent",
+        discountValue: 20,
+        applyScope: "all",
+        audience: "returning",
+        vehicleSlugs: [],
+        serviceSlugs: [],
+        assignedUserIds: [],
+        assignedEmails: [],
+        minRentalDays: 7,
+        minSubtotalUsd: 0,
+        maxTotalUses: null,
+        maxUsesPerUser: 3,
+        usageCount: 0,
+        redemptions: [],
+        terms: [
+            {
+                ru: "Минимальный срок аренды — 7 дней.",
+                en: "Minimum rental period is 7 days.",
+            },
+            {
+                ru: "Доступен пользователям с предыдущими заказами.",
+                en: "Available to users with previous bookings.",
+            },
+        ],
+        startsAt: new Date("2026-01-01T00:00:00.000Z"),
+        endsAt: null,
+    },
+    {
+        slug: "event-pair-code",
+        sortOrder: 4,
+        isPublished: true,
+        title: {
+            ru: "Промокод на пару автомобилей",
+            en: "Two-car event code",
+        },
+        excerpt: {
+            ru: "Фиксированная скидка при заказе нескольких автомобилей для события или съёмки.",
+            en: "A fixed discount when ordering multiple vehicles for an event or shoot.",
+        },
+        description: [
+            {
+                ru: "Код полезен для свадеб, фотосессий и презентаций, где нужно несколько автомобилей в едином стиле.",
+                en: "The code is useful for weddings, shoots, and launches where several vehicles must match visually.",
+            },
+            {
+                ru: "Менеджер проверит состав автомобилей и подтвердит финальную стоимость после заявки.",
+                en: "A manager will check the vehicle lineup and confirm the final price after the request.",
+            },
+        ],
+        image: "/benefits/2.png",
+        imageAlt: {
+            ru: "Промокод Luxerra для события",
+            en: "Luxerra event promo code",
+        },
+        badge: {
+            ru: "События",
+            en: "Events",
+        },
+        promoCode: "EVENT250",
+        discountType: "fixed",
+        discountValue: 250,
+        applyScope: "all",
+        audience: "public",
+        vehicleSlugs: [],
+        serviceSlugs: [],
+        assignedUserIds: [],
+        assignedEmails: [],
+        minRentalDays: 1,
+        minSubtotalUsd: 900,
+        maxTotalUses: 30,
+        maxUsesPerUser: 1,
+        usageCount: 0,
+        redemptions: [],
+        terms: [
+            {
+                ru: "Минимальная сумма расчёта — 900$.",
+                en: "Minimum estimate is $900.",
+            },
+            {
+                ru: "Финальная применимость подтверждается менеджером.",
+                en: "Final applicability is confirmed by a manager.",
+            },
+        ],
+        startsAt: new Date("2026-01-01T00:00:00.000Z"),
+        endsAt: new Date("2026-09-30T23:59:59.000Z"),
+    },
+];

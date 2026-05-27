@@ -1,0 +1,121 @@
+[
+  {
+    "slug": "mercedes-benz-cla-200",
+    "sortOrder": 16,
+    "isFeatured": false,
+    "isPublished": true,
+    "name": {
+      "ru": "Mercedes-Benz CLA 200",
+      "en": "Mercedes-Benz CLA 200"
+    },
+    "brand": {
+      "ru": "Mercedes-Benz",
+      "en": "Mercedes-Benz"
+    },
+    "carType": {
+      "ru": "Седан",
+      "en": "Sedan"
+    },
+    "engineType": {
+      "ru": "Бензиновый",
+      "en": "Gasoline"
+    },
+    "drivetrain": {
+      "ru": "Передний привод",
+      "en": "Front-wheel drive"
+    },
+    "transmission": {
+      "ru": "Автомат",
+      "en": "Automatic"
+    },
+    "detailTitle": {
+      "ru": "Аренда Mercedes-Benz CLA 200",
+      "en": "Rent Mercedes-Benz CLA 200"
+    },
+    "description": {
+      "ru": "Mercedes-Benz CLA 200 — компактный премиальный седан с выразительным силуэтом, комфортным салоном и спокойной городской динамикой. Подходит для деловых встреч, вечерних маршрутов по Москве и поездок, где важны стиль и предсказуемый комфорт.",
+      "en": "The Mercedes-Benz CLA 200 is a compact premium sedan with a distinctive silhouette, a comfortable cabin, and composed city performance. It fits business meetings, evening routes around Moscow, and trips where style and predictable comfort matter."
+    },
+    "cardImage": {
+      "src": "/booking-mercedes/cla-200-front.png"
+    },
+    "gallery": [
+      {
+        "src": "/booking-mercedes/cla-200-front.png"
+      },
+      {
+        "src": "/booking-mercedes/cla-200-rear.png"
+      },
+      {
+        "src": "/booking-mercedes/cla-200-back.png"
+      },
+      {
+        "src": "/booking-mercedes/cla-200-fr.png"
+      },
+      {
+        "src": "/booking-mercedes/cla-200-by.png"
+      }
+    ],
+    "topSpeedKph": 229,
+    "zeroToHundredSeconds": 8.4,
+    "horsepower": 163,
+    "trunkVolumeLiters": 460,
+    "securityDepositUsd": 1600,
+    "rates": [
+      {
+        "key": "hourly",
+        "label": {
+          "ru": "Почасовая аренда (мин. 4 часа)",
+          "en": "Hourly (min. 4 hrs)"
+        },
+        "amount": 95,
+        "unit": "hour"
+      },
+      {
+        "key": "one-day",
+        "label": {
+          "ru": "1 день",
+          "en": "1 day"
+        },
+        "amount": 650,
+        "unit": "fixed"
+      },
+      {
+        "key": "seven-to-fourteen-days",
+        "label": {
+          "ru": "7-14 дней",
+          "en": "7-14 days"
+        },
+        "amount": 520,
+        "unit": "day"
+      },
+      {
+        "key": "thirty-plus-days",
+        "label": {
+          "ru": "30+ дней",
+          "en": "30+ days"
+        },
+        "amount": 450,
+        "unit": "day"
+      },
+      {
+        "key": "with-chauffeur",
+        "label": {
+          "ru": "С водителем (мин. 4 часа)",
+          "en": "With Chauffeur (min. 4 hrs)"
+        },
+        "amount": 175,
+        "unit": "hour"
+      },
+      {
+        "key": "security-deposit",
+        "label": {
+          "ru": "Страховой депозит",
+          "en": "Security Deposit"
+        },
+        "amount": 1600,
+        "unit": "fixed"
+      }
+    ]
+  }
+]
