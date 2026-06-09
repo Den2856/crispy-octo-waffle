@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://crispy-octo-waffle.onrender.com/api/:path*"
+    },
+    {
+      "source": "/uploads/:path*",
+      "destination": "https://crispy-octo-waffle.onrender.com/uploads/:path*"
+    }
+  ]
+}
